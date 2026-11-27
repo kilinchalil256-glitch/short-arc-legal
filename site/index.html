@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Short Arc Studios — Interactive Vertical Fiction</title>
+  <style>
+    :root {
+      --bg: #091214;
+      --card: #101e22;
+      --border: #254147;
+      --text: #f2efe9;
+      --muted: #b7c2c4;
+      --amber: #e8b04b;
+      --teal: #a7e8eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at top, #13282d 0%, var(--bg) 60%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 48px 24px; flex: 1; width: 100%; }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: var(--amber);
+      border: 1px solid rgba(232, 176, 75, 0.45);
+      background: rgba(232, 176, 75, 0.08);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+      font-weight: 700;
+    }
+    h1 { font-size: 40px; line-height: 1.15; margin-bottom: 14px; letter-spacing: -0.5px; }
+    p.lead { font-size: 18px; color: var(--muted); margin-bottom: 32px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .card h2 { font-size: 20px; color: var(--teal); margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 15px; }
+    .links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+    .links a {
+      color: var(--text);
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: var(--card);
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .links a:hover { border-color: var(--amber); color: var(--amber); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 20px 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    footer a { color: var(--teal); text-decoration: none; margin: 0 10px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="badge">Short Arc Studios</div>
+    <h1>Interactive 30-Day Vertical Mystery Fiction</h1>
+    <p class="lead">
+      Short Arc Studios produces serialized, audience-driven vertical thriller stories including
+      <strong>TERMINAL ZERO</strong> — a 30-day interactive survival mystery where viewer A/B votes shape the next episode.
+    </p>
+
+    <section class="card">
+      <h2>How It Works</h2>
+      <p>
+        Each episode presents a branching cliffhanger across YouTube Shorts, Instagram Reels, Facebook Reels, and TikTok.
+        Public audience A/B vote comments are tallied after 24 hours, and the winning branch becomes canon on the following day.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Creator Publishing Tooling</h2>
+      <p>
+        Short Arc Studio Publisher is an internal creator workflow used exclusively by Short Arc Studios to upload creator-owned
+        episodes and aggregate public A/B vote counts on our official brand channels. We do not offer public sign-ups, sell data,
+        or access private user accounts.
+      </p>
+    </section>
+
+    <nav class="links">
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+    </nav>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 Short Arc Studios</span>
+    <a href="./privacy.html">Privacy Policy</a>
+    <a href="./terms.html">Terms of Service</a>
+  </footer>
+</body>
+</html>
